@@ -1,6 +1,6 @@
 {
   "name": "molana-mailer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A simple and efficient email sending package using nodemailer with TypeScript support, pre-built templates, and bulk email capabilities",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -45,11 +45,19 @@
   "jest": {
     "preset": "ts-jest",
     "testEnvironment": "node",
-    "testMatch": ["**/tests/**/*.test.ts"],
-    "setupFilesAfterEnv": ["<rootDir>/tests/setup.ts"],
+    "testMatch": [
+      "**/tests/**/*.test.ts"
+    ],
+    "setupFilesAfterEnv": [
+      "<rootDir>/tests/setup.ts"
+    ],
     "transform": {
       "^.+\\.ts$": "ts-jest"
     },
-    "moduleFileExtensions": ["ts", "js", "json"]
+    "moduleFileExtensions": [
+      "ts",
+      "js",
+      "json"
+    ]
   }
 }
